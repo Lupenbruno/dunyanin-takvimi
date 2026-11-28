@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dünyanın Takvimi Privacy Policy</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: single reading column, brand band on top, English first then Turkish */
+:root {
+  --bg: #FBF6EE;        /* brand cream */
+  --surface: #F3ECE0;
+  --fg: #1B2A4A;        /* brand navy */
+  --muted: #5E6880;
+  --accent: #D64541;    /* brand red */
+  --rule: #E2D8C8;
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111A2E; --surface: #18233B; --fg: #EEE7DB; --muted: #A3ABBE; --accent: #E8615D; --rule: #2A3652; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111A2E; --surface: #18233B; --fg: #EEE7DB; --muted: #A3ABBE; --accent: #E8615D; --rule: #2A3652; color-scheme: dark }
+
+body { background: var(--bg); color: var(--fg); font-family: var(--font); font-size: 16px; line-height: 1.65; }
+.wrap { max-width: 44rem; margin: 0 auto; padding-block: 3rem 4rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.brand { display: flex; align-items: center; gap: .6rem; font-weight: 600; font-size: .85rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.brand i { width: .7rem; height: .7rem; border-radius: 50%; background: var(--accent); display: inline-block; }
+h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); line-height: 1.15; margin: 1rem 0 .5rem; letter-spacing: -.02em; text-wrap: balance; }
+.meta { color: var(--muted); font-size: .9rem; display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; }
+.lang { margin: 1.5rem 0 2.5rem; font-size: .9rem; }
+.lang a { color: var(--accent); font-weight: 600; text-decoration: none; }
+.lang a:hover, .lang a:focus-visible { text-decoration: underline; }
+section + section { margin-top: 3.5rem; padding-top: 2.5rem; border-top: 1px solid var(--rule); }
+h2 { font-size: 1.15rem; margin: 2rem 0 .4rem; text-wrap: balance; }
+h2 .n { color: var(--accent); font-variant-numeric: tabular-nums; margin-right: .5rem; }
+p, li { margin: .4rem 0; }
+ul { padding-left: 1.2rem; }
+.note { background: var(--surface); border-left: 3px solid var(--accent); padding: .9rem 1.1rem; border-radius: 0 6px 6px 0; margin: 1.2rem 0; }
+.mail { font-weight: 600; user-select: all; }
+a { color: var(--accent); }
+code { font-size: .88em; background: var(--surface); padding: .1em .35em; border-radius: 4px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+:root { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+body { margin: 0; }
+.code-box { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; padding: .8rem 1rem; margin: 1rem 0; }
+.code-box code { flex: 1 1 12rem; min-width: 0; overflow-wrap: anywhere; font-size: .95rem; background: none; padding: 0; }
+button { font: inherit; font-weight: 600; color: var(--bg); background: var(--fg); border: 0; border-radius: 6px; padding: .45rem .9rem; cursor: pointer; }
+button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="brand"><i></i>Dünyanın Takvimi</div>
+
+  <section id="en" lang="en">
+    <h1>Privacy Policy</h1>
+    <div class="meta"><span>Effective date: 28 November 2026</span><span>Applies to: Dünyanın Takvimi publishing tool</span></div>
+    <p class="lang">Türkçe metin için: <a href="#tr">Gizlilik Politikası</a></p>
+
+    <div class="note">Dünyanın Takvimi ("The World's Calendar") is a Turkish-language history channel. Its publishing tool is a private application used only by the channel owner to send the channel's own videos to the channel's own TikTok, YouTube and Instagram accounts. This policy explains what data the tool handles. In short: it handles only the channel's own account data, keeps it on a private server, and shares it with no one.</div>
+
+    <h2><span class="n">1</span>Whose data</h2>
+    <p>The only person who signs in to the tool is the channel owner. The tool does not collect any data about people who watch, like or comment on our videos.</p>
+
+    <h2><span class="n">2</span>Data received from TikTok</h2>
+    <p>When the channel owner connects the TikTok account, TikTok provides:</p>
+    <ul>
+      <li>basic account information: the account's open ID, display name and profile picture (scope <code>user.info.basic</code>);</li>
+      <li>an access token and a refresh token that allow the tool to upload videos to that account (scope <code>video.upload</code>);</li>
+      <li>the upload ID and processing status of each video the tool sends.</li>
+    </ul>
+
+    <h2><span class="n">3</span>How the data is used</h2>
+    <p>The data is used only to upload the channel's own videos to the same TikTok account as drafts and to check whether each upload finished. It is not used for advertising, profiling or analytics about other people.</p>
+
+    <h2><span class="n">4</span>Storage and security</h2>
+    <p>Tokens are stored on a private server owned by the channel owner, in a file that only the owner's system account can read. They are never written into source code, logs or messages. All communication with TikTok uses TikTok's official API over HTTPS.</p>
+
+    <h2><span class="n">5</span>Sharing</h2>
+    <p>We do not sell, rent or share this data with anyone. The data is sent only to TikTok's own API, and only to perform the uploads described above.</p>
+
+    <h2><span class="n">6</span>Retention and deletion</h2>
+    <ul>
+      <li>Tokens are kept only while the connection is active. TikTok refresh tokens expire after 180 days unless renewed.</li>
+      <li>The connection can be removed at any time from the app permissions section of the TikTok account's settings. After that, the stored tokens stop working and we delete them from the server within 7 days.</li>
+      <li>Upload IDs and status records are kept in the channel's private publishing log for up to 12 months and then deleted.</li>
+      <li>You can ask us to delete any data at the address below.</li>
+    </ul>
+
+    <h2><span class="n">7</span>Children</h2>
+    <p>The tool is not directed at children and is used only by the adult channel owner.</p>
+
+    <h2><span class="n">8</span>Changes</h2>
+    <p>We may update this policy. The effective date at the top of this page shows when it last changed.</p>
+
+    <h2><span class="n">9</span>Contact</h2>
+    <p>Email: <span class="mail">contacthubly@gmail.com</span></p>
+  </section>
+
+  <section id="tr" lang="tr">
+    <h1>Gizlilik Politikası</h1>
+    <div class="meta"><span>Yürürlük tarihi: 28 Kasım 2026</span><span>Kapsam: Dünyanın Takvimi yayın aracı</span></div>
+    <p class="lang">English version: <a href="#en">Privacy Policy</a></p>
+
+    <div class="note">Dünyanın Takvimi, Türkçe bir tarih kanalıdır. Yayın aracı, kanalın kendi videolarını kanalın TikTok, YouTube ve Instagram hesaplarına göndermek için yalnızca kanal sahibinin kullandığı kişisel bir uygulamadır. Bu politika aracın hangi verileri işlediğini anlatır. Kısaca: araç yalnızca kanalın kendi hesap verilerini işler, bunları özel bir sunucuda tutar ve kimseyle paylaşmaz.</div>
+
+    <h2><span class="n">1</span>Kimin verisi</h2>
+    <p>Araca giriş yapan tek kişi kanal sahibidir. Araç, videolarımızı izleyen, beğenen ya da yorum yapan kişiler hakkında hiçbir veri toplamaz.</p>
+
+    <h2><span class="n">2</span>TikTok'tan alınan veriler</h2>
+    <p>Kanal sahibi TikTok hesabını bağladığında TikTok şunları sağlar:</p>
+    <ul>
+      <li>temel hesap bilgileri: hesabın open ID'si, görünen adı ve profil resmi (<code>user.info.basic</code> izni);</li>
+      <li>aracın o hesaba video yüklemesini sağlayan erişim ve yenileme token'ları (<code>video.upload</code> izni);</li>
+      <li>gönderilen her videonun yükleme kimliği ve işlenme durumu.</li>
+    </ul>
+
+    <h2><span class="n">3</span>Verilerin kullanımı</h2>
+    <p>Veriler yalnızca kanalın kendi videolarını aynı TikTok hesabına taslak olarak yüklemek ve her yüklemenin tamamlanıp tamamlanmadığını kontrol etmek için kullanılır. Reklam, profilleme ya da başka kişiler hakkında analiz için kullanılmaz.</p>
+
+    <h2><span class="n">4</span>Saklama ve güvenlik</h2>
+    <p>Token'lar kanal sahibine ait özel bir sunucuda, yalnızca sahibin sistem hesabının okuyabildiği bir dosyada saklanır. Kaynak koda, kayıtlara ya da mesajlara asla yazılmaz. TikTok ile tüm iletişim TikTok'un resmi API'si üzerinden HTTPS ile yapılır.</p>
+
+    <h2><span class="n">5</span>Paylaşım</h2>
+    <p>Bu verileri kimseye satmayız, kiralamayız, paylaşmayız. Veriler yalnızca yukarıdaki yüklemeleri yapmak için TikTok'un kendi API'sine gönderilir.</p>
+
+    <h2><span class="n">6</span>Saklama süresi ve silme</h2>
+    <ul>
+      <li>Token'lar yalnızca bağlantı etkin olduğu sürece tutulur. TikTok yenileme token'ları yenilenmezse 180 gün sonra geçersiz olur.</li>
+      <li>Bağlantı, TikTok hesap ayarlarındaki uygulama izinleri bölümünden istendiği an kaldırılabilir. Bundan sonra saklanan token'lar çalışmaz ve 7 gün içinde sunucudan silinir.</li>
+      <li>Yükleme kimlikleri ve durum kayıtları kanalın özel yayın günlüğünde en fazla 12 ay tutulur, sonra silinir.</li>
+      <li>Herhangi bir verinin silinmesini aşağıdaki adresten isteyebilirsiniz.</li>
+    </ul>
+
+    <h2><span class="n">7</span>Çocuklar</h2>
+    <p>Araç çocuklara yönelik değildir ve yalnızca yetişkin kanal sahibi tarafından kullanılır.</p>
+
+    <h2><span class="n">8</span>Değişiklikler</h2>
+    <p>Bu politikayı güncelleyebiliriz. Sayfanın başındaki yürürlük tarihi son değişikliğin tarihini gösterir.</p>
+
+    <h2><span class="n">9</span>İletişim</h2>
+    <p>E-posta: <span class="mail">contacthubly@gmail.com</span></p>
+  </section>
+</div>
+</body>
+</html>

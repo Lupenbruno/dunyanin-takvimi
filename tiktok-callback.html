@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dünyanın Takvimi TikTok bağlantısı</title>
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<style>
+/* Layout: single reading column, brand band on top, English first then Turkish */
+:root {
+  --bg: #FBF6EE;        /* brand cream */
+  --surface: #F3ECE0;
+  --fg: #1B2A4A;        /* brand navy */
+  --muted: #5E6880;
+  --accent: #D64541;    /* brand red */
+  --rule: #E2D8C8;
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111A2E; --surface: #18233B; --fg: #EEE7DB; --muted: #A3ABBE; --accent: #E8615D; --rule: #2A3652; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111A2E; --surface: #18233B; --fg: #EEE7DB; --muted: #A3ABBE; --accent: #E8615D; --rule: #2A3652; color-scheme: dark }
+
+body { background: var(--bg); color: var(--fg); font-family: var(--font); font-size: 16px; line-height: 1.65; }
+.wrap { max-width: 44rem; margin: 0 auto; padding-block: 3rem 4rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.brand { display: flex; align-items: center; gap: .6rem; font-weight: 600; font-size: .85rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.brand i { width: .7rem; height: .7rem; border-radius: 50%; background: var(--accent); display: inline-block; }
+h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); line-height: 1.15; margin: 1rem 0 .5rem; letter-spacing: -.02em; text-wrap: balance; }
+.meta { color: var(--muted); font-size: .9rem; display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; }
+.lang { margin: 1.5rem 0 2.5rem; font-size: .9rem; }
+.lang a { color: var(--accent); font-weight: 600; text-decoration: none; }
+.lang a:hover, .lang a:focus-visible { text-decoration: underline; }
+section + section { margin-top: 3.5rem; padding-top: 2.5rem; border-top: 1px solid var(--rule); }
+h2 { font-size: 1.15rem; margin: 2rem 0 .4rem; text-wrap: balance; }
+h2 .n { color: var(--accent); font-variant-numeric: tabular-nums; margin-right: .5rem; }
+p, li { margin: .4rem 0; }
+ul { padding-left: 1.2rem; }
+.note { background: var(--surface); border-left: 3px solid var(--accent); padding: .9rem 1.1rem; border-radius: 0 6px 6px 0; margin: 1.2rem 0; }
+.mail { font-weight: 600; user-select: all; }
+a { color: var(--accent); }
+code { font-size: .88em; background: var(--surface); padding: .1em .35em; border-radius: 4px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+:root { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+body { margin: 0; }
+.code-box { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; padding: .8rem 1rem; margin: 1rem 0; }
+.code-box code { flex: 1 1 12rem; min-width: 0; overflow-wrap: anywhere; font-size: .95rem; background: none; padding: 0; }
+button { font: inherit; font-weight: 600; color: var(--bg); background: var(--fg); border: 0; border-radius: 6px; padding: .45rem .9rem; cursor: pointer; }
+button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="brand"><i></i>Dünyanın Takvimi</div>
+  <h1>TikTok bağlantısı</h1>
+  <p class="meta">Bu sayfa yalnızca kanal sahibinin TikTok yetkilendirmesi içindir.</p>
+
+  <div id="ok" hidden>
+    <p>TikTok onayı alındı. Aşağıdaki kodu kopyala ve sunucuda bekleyen yetkilendirme komutuna yapıştır. Kod birkaç dakika içinde geçersiz olur ve yalnızca bir kez kullanılabilir.</p>
+    <div class="code-box">
+      <code id="kod"></code>
+      <button id="kopyala" type="button">Kopyala</button>
+    </div>
+    <p class="meta" id="durum-satiri"></p>
+  </div>
+
+  <div id="hata" hidden class="note">
+    <p><strong>TikTok onayı tamamlanmadı.</strong></p>
+    <p id="hata-metni"></p>
+  </div>
+
+  <div id="bos" class="note">
+    <p>Adreste yetkilendirme kodu yok. Bu sayfa TikTok onay ekranından sonra kendiliğinden açılır.</p>
+  </div>
+
+  <p class="lang"><a href="./">Ana sayfa</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
+</div>
+<script>
+(function () {
+  var p = new URLSearchParams(location.search);
+  var kod = p.get("code"), hata = p.get("error"), durum = p.get("state");
+  if (kod || hata) document.getElementById("bos").hidden = true;
+  if (kod) {
+    document.getElementById("ok").hidden = false;
+    document.getElementById("kod").textContent = kod;
+    if (durum) document.getElementById("durum-satiri").textContent = "Doğrulama değeri (state): " + durum;
+    document.getElementById("kopyala").addEventListener("click", function () {
+      var b = this;
+      navigator.clipboard.writeText(kod).then(function () { b.textContent = "Kopyalandı"; }, function () {
+        var r = document.createRange(); r.selectNodeContents(document.getElementById("kod"));
+        var s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = "Seçildi, Ctrl+C ile kopyala";
+      });
+    });
+  } else if (hata) {
+    document.getElementById("hata").hidden = false;
+    document.getElementById("hata-metni").textContent = hata + (p.get("error_description") ? ": " + p.get("error_description") : "");
+  }
+  // Kodu tarayıcı geçmişinde bırakma
+  if (location.search) history.replaceState(null, "", location.pathname);
+})();
+</script>
+</body>
+</html>
