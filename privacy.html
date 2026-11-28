@@ -68,12 +68,13 @@ button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
     <p>When the channel owner connects the TikTok account, TikTok provides:</p>
     <ul>
       <li>basic account information: the account's open ID, display name and profile picture (scope <code>user.info.basic</code>);</li>
-      <li>an access token and a refresh token that allow the tool to upload videos to that account (scope <code>video.upload</code>);</li>
-      <li>the upload ID and processing status of each video the tool sends.</li>
+      <li>an access token and a refresh token that allow the tool to post videos to that account (scope <code>video.publish</code>);</li>
+      <li>the account's current posting options: available privacy levels, whether comments, Duet and Stitch are allowed, and the maximum video length;</li>
+      <li>the post ID and publishing status of each video the tool sends.</li>
     </ul>
 
     <h2><span class="n">3</span>How the data is used</h2>
-    <p>The data is used only to upload the channel's own videos to the same TikTok account as drafts and to check whether each upload finished. It is not used for advertising, profiling or analytics about other people.</p>
+    <p>The data is used only to publish the channel's own videos to the same TikTok account, to apply the posting options TikTok allows for that account, and to check whether each post finished. It is not used for advertising, profiling or analytics about other people.</p>
 
     <h2><span class="n">4</span>Storage and security</h2>
     <p>Tokens are stored on a private server owned by the channel owner, in a file that only the owner's system account can read. They are never written into source code, logs or messages. All communication with TikTok uses TikTok's official API over HTTPS.</p>
@@ -85,7 +86,7 @@ button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
     <ul>
       <li>Tokens are kept only while the connection is active. TikTok refresh tokens expire after 180 days unless renewed.</li>
       <li>The connection can be removed at any time from the app permissions section of the TikTok account's settings. After that, the stored tokens stop working and we delete them from the server within 7 days.</li>
-      <li>Upload IDs and status records are kept in the channel's private publishing log for up to 12 months and then deleted.</li>
+      <li>Post IDs and status records are kept in the channel's private publishing log for up to 12 months and then deleted.</li>
       <li>You can ask us to delete any data at the address below.</li>
     </ul>
 
@@ -113,12 +114,13 @@ button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
     <p>Kanal sahibi TikTok hesabını bağladığında TikTok şunları sağlar:</p>
     <ul>
       <li>temel hesap bilgileri: hesabın open ID'si, görünen adı ve profil resmi (<code>user.info.basic</code> izni);</li>
-      <li>aracın o hesaba video yüklemesini sağlayan erişim ve yenileme token'ları (<code>video.upload</code> izni);</li>
-      <li>gönderilen her videonun yükleme kimliği ve işlenme durumu.</li>
+      <li>aracın o hesapta video paylaşmasını sağlayan erişim ve yenileme token'ları (<code>video.publish</code> izni);</li>
+      <li>hesabın güncel paylaşım seçenekleri: kullanılabilir gizlilik seviyeleri, yorum, Düet ve Stitch'e izin verilip verilmediği ve azami video süresi;</li>
+      <li>gönderilen her videonun paylaşım kimliği ve yayın durumu.</li>
     </ul>
 
     <h2><span class="n">3</span>Verilerin kullanımı</h2>
-    <p>Veriler yalnızca kanalın kendi videolarını aynı TikTok hesabına taslak olarak yüklemek ve her yüklemenin tamamlanıp tamamlanmadığını kontrol etmek için kullanılır. Reklam, profilleme ya da başka kişiler hakkında analiz için kullanılmaz.</p>
+    <p>Veriler yalnızca kanalın kendi videolarını aynı TikTok hesabında yayınlamak, TikTok'un o hesap için izin verdiği paylaşım seçeneklerini uygulamak ve her paylaşımın tamamlanıp tamamlanmadığını kontrol etmek için kullanılır. Reklam, profilleme ya da başka kişiler hakkında analiz için kullanılmaz.</p>
 
     <h2><span class="n">4</span>Saklama ve güvenlik</h2>
     <p>Token'lar kanal sahibine ait özel bir sunucuda, yalnızca sahibin sistem hesabının okuyabildiği bir dosyada saklanır. Kaynak koda, kayıtlara ya da mesajlara asla yazılmaz. TikTok ile tüm iletişim TikTok'un resmi API'si üzerinden HTTPS ile yapılır.</p>
@@ -130,7 +132,7 @@ button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
     <ul>
       <li>Token'lar yalnızca bağlantı etkin olduğu sürece tutulur. TikTok yenileme token'ları yenilenmezse 180 gün sonra geçersiz olur.</li>
       <li>Bağlantı, TikTok hesap ayarlarındaki uygulama izinleri bölümünden istendiği an kaldırılabilir. Bundan sonra saklanan token'lar çalışmaz ve 7 gün içinde sunucudan silinir.</li>
-      <li>Yükleme kimlikleri ve durum kayıtları kanalın özel yayın günlüğünde en fazla 12 ay tutulur, sonra silinir.</li>
+      <li>Paylaşım kimlikleri ve durum kayıtları kanalın özel yayın günlüğünde en fazla 12 ay tutulur, sonra silinir.</li>
       <li>Herhangi bir verinin silinmesini aşağıdaki adresten isteyebilirsiniz.</li>
     </ul>
 
